@@ -13,6 +13,7 @@
 | Osztály |
 | ------- |
 | [Sudoku](https://github.com/KDMashy/sudoku-frontend/wiki/Sudoku-oszt%C3%A1ly) |
+| [Utils](https://github.com/KDMashy/sudoku-frontend/wiki/Utils) |
 
 | Komponens |
 | --------- |
