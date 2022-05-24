@@ -25,6 +25,8 @@ jeleníti meg.
 
 > Algoritmussal lett volna eredetileg megoldva, ami megfelelő html formát adott vissza, de nem tudta JSX elementként megjeleníteni, ezért folyamodtam ilyen eszközökhöz, az egyes komponensek kérnek x és y értékeket hogy megfelelően ellegyenek helyezve, és feltöltve.
 
+> A felépítés célja az, hogy a megfelelő design-ot amit terveztem rá tudjam illeszteni
+
 > A feltöltése is a komponensben történik, első alkalommal megnézi hogy üres-e a megadott süti, vagy létezik-e egyáltalán, ha nem, akkor csupa 0 mátrixot ad, és üres táblát jelenít meg, különben nem generál. Amikor az input fieldekig jut jön szóba a feltöltés.
 
 > A feltöltés során beolvassa sütiből a táblát, amin a 0 értékeket üres stringgé alakítja megjelenítésben, különben megjeleníti a megfelelő számot a megfelelő helyen. setValue metódus intézi.
