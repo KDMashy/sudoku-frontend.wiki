@@ -19,3 +19,4 @@
 | --------- |
 | [Sudoku Tábla](https://github.com/KDMashy/sudoku-frontend/wiki/Sudoku-t%C3%A1bla) |
 | [Navbar](https://github.com/KDMashy/sudoku-frontend/wiki/Navbar) |
+| [Footer](https://github.com/KDMashy/sudoku-frontend/wiki/Footer) |
